@@ -30,7 +30,7 @@
 #define hs_size(s)          ((s).et)
 #define hs_push(s, i)       ((s).a[((s).et)++] = i)
 #define hs_pop(s)           ((s).a[--((s).et)])
-#define hs_top(s)           ((s).a[et-1])
+#define hs_top(s)           ((s).a[(s).et-1])
 #define hs_A(s, i)          ((s).a[i])
 
 #endif
